@@ -24,7 +24,7 @@ No modals at startup; no config seeding needed (TroiaLens.ini is created with
 defaults on first run — remove `plugins/Config/TroiaLens.ini` after the slot
 for a pristine state).
 
-## Expected PASS list (14)
+## Expected PASS list (14) — validated 2026-12-28, ALL PASS
 
 - menu 'TroiaLens paneli' / 'Aktif dosyayı analiz et' / 'Sözdizimi renkleri' /
   'Hakkında' present (4)
